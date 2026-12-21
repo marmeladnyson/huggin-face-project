@@ -3,3 +3,4 @@
 torch
 torchvision
 gradio
+facenet_pytorch --no-deps
